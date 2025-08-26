@@ -46,5 +46,3 @@ async def create_story(ctx: Context, topic: str) -> str:
 
 # Expose the server as a runnable ASGI application
 mcp_app = mcp.streamable_http_app()
-
-#Time-57:44
